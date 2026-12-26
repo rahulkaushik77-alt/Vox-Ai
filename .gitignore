@@ -1,0 +1,32 @@
+
+# Environment files - keep all private
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Firebase private credentials
+*service-account*.json
+*firebase-adminsdk*.json
+credentials/
+secrets/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
